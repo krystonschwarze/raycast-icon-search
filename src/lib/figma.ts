@@ -29,7 +29,7 @@ export class FigmaService {
     try {
       onProgress?.({ current: 10, total: 100, step: "connecting" });
 
-      let targetFrame: unknown = null;
+      let targetFrame: any = null;
 
       // PROGRESSIVE DEPTH SUCHE - erhöht depth schrittweise bis Frame gefunden!
       for (let currentDepth = 3; currentDepth <= 10; currentDepth++) {
